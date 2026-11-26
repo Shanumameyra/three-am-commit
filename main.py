@@ -6,6 +6,9 @@ Writes a single original git commit message (max 139 characters) to
 never writes inside the repo: the only write target is the output path
 given by OUTPUT_PATH (default /output/entry.txt), guarded so a failure
 there cannot crash the run.
+
+Gate enforced here, mirroring the bounty spec: UTF-8 text, 1-139
+characters, a single line, not only whitespace.
 """
 
 import os
